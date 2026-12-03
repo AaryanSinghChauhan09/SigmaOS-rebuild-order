@@ -1,6 +1,6 @@
 # SigmaOS-rebuild-order
 
-SigmaOS rebuild-order component (Arch Linux inspired)
+SigmaOS rebuild-order component (SigmaOS inspired)
 
 - **Category:** DevOps
 - **Engine:** build_ci
