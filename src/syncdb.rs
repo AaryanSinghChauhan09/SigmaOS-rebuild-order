@@ -141,17 +141,10 @@ fn parse_desc(text: &str) -> Option<SyncPkg> {
     let get = |name: &str| -> Vec<String> {
         fields
             .get(name)
-            .map(|v| {
-                v.iter()
-                    .filter(|s| !s.is_empty())
-                    .cloned()
-                    .collect()
-            })
+            .map(|v| v.iter().filter(|s| !s.is_empty()).cloned().collect())
             .unwrap_or_default()
     };
-    let first = |name: &str| -> String {
-        get(name).into_iter().next().unwrap_or_default()
-    };
+    let first = |name: &str| -> String { get(name).into_iter().next().unwrap_or_default() };
     let name = first("NAME");
     if name.is_empty() {
         return None;
@@ -186,7 +179,9 @@ fn decompress(data: &[u8]) -> Option<Vec<u8>> {
     }
     if data.starts_with(&[0x1F, 0x8B]) {
         let mut out = Vec::new();
-        flate2::read::GzDecoder::new(data).read_to_end(&mut out).ok()?;
+        flate2::read::GzDecoder::new(data)
+            .read_to_end(&mut out)
+            .ok()?;
         return Some(out);
     }
     if data.starts_with(&[0xFD, 0x37, 0x7A, 0x58, 0x5A, 0x00]) {
@@ -258,7 +253,8 @@ mod tests {
             h.set_size(desc.len() as u64);
             h.set_mode(0o644);
             h.set_cksum();
-            b.append_data(&mut h, "extra/foo-1-1/desc", desc.as_bytes()).unwrap();
+            b.append_data(&mut h, "extra/foo-1-1/desc", desc.as_bytes())
+                .unwrap();
             b.finish().unwrap();
         }
         std::fs::create_dir_all(dir.path().join("sync")).unwrap();

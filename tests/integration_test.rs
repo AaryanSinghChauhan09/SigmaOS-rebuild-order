@@ -1,6 +1,6 @@
 //! Integration tests for sigmaos-rebuild-order.
 
-use sigmaos_rebuild_order::{SyncDb, SyncPkg, rebuild_order};
+use sigmaos_rebuild_order::{rebuild_order, SyncDb, SyncPkg};
 
 fn pkg(name: &str, depends: &[&str], provides: &[&str]) -> SyncPkg {
     SyncPkg {

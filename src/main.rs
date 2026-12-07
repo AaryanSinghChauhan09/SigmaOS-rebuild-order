@@ -10,7 +10,7 @@
 use std::path::PathBuf;
 use std::process::ExitCode;
 
-use sigmaos_rebuild_order::{RebuildError, SyncDb, rebuild_order};
+use sigmaos_rebuild_order::{rebuild_order, RebuildError, SyncDb};
 
 struct Cli {
     pkgnames: Vec<String>,
@@ -24,7 +24,10 @@ struct Cli {
 fn parse_args() -> Result<Cli, String> {
     let mut cli = Cli {
         pkgnames: vec![],
-        repos: "core,extra,multilib".split(',').map(str::to_string).collect(),
+        repos: "core,extra,multilib"
+            .split(',')
+            .map(str::to_string)
+            .collect(),
         dbpath: PathBuf::from("/var/lib/pacman"),
         dotfile: None,
         no_reverse_depends: false,
@@ -69,7 +72,12 @@ fn main() -> ExitCode {
     };
     let result = (|| -> Result<Vec<String>, RebuildError> {
         let db = SyncDb::load(&cli.dbpath, &cli.repos)?;
-        rebuild_order(&db, &cli.pkgnames, cli.no_reverse_depends, cli.with_check_depends)
+        rebuild_order(
+            &db,
+            &cli.pkgnames,
+            cli.no_reverse_depends,
+            cli.with_check_depends,
+        )
     })();
     match result {
         Ok(order) => {

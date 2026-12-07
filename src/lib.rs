@@ -114,7 +114,10 @@ pub fn rebuild_order(
     let mut reverse_deps: HashMap<String, HashSet<String>> = HashMap::new();
     for pkg in &db.packages {
         for dep in dep_names(pkg, with_check_depends) {
-            reverse_deps.entry(dep).or_default().insert(pkg.name.clone());
+            reverse_deps
+                .entry(dep)
+                .or_default()
+                .insert(pkg.name.clone());
         }
     }
 
@@ -122,9 +125,7 @@ pub fn rebuild_order(
     let mut provides_map: HashMap<String, String> = HashMap::new();
     let mut provides: Vec<String> = Vec::new();
     for pkg in pkgnames {
-        let repopkg = db
-            .find(pkg)
-            .ok_or(RebuildError::PackageNotFound)?;
+        let repopkg = db.find(pkg).ok_or(RebuildError::PackageNotFound)?;
         for provide in &repopkg.provides {
             provides.push(provide.clone());
             provides_map.insert(provide.clone(), repopkg.name.clone());
