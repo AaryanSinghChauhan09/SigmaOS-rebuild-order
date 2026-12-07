@@ -5,7 +5,6 @@
 //! DEPENDS, MAKEDEPENDS, CHECKDEPENDS, PROVIDES.
 
 use std::{
-    collections::HashSet,
     io::Read,
     path::{Path, PathBuf},
 };
