@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! `sigmaos-rebuild-order` CLI.
 //!
 //! Usage: sigmaos-rebuild-order [OPTIONS] <PKGNAME>...

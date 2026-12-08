@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! Rebuild-order graph computation, ported from `archlinux/arch-rebuild-order`.
 //!
 //! Builds a reverse-dependency graph from pacman sync dbs and emits the
