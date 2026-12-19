@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rebuild-order-maintenance
-description: Maintain SigmaOS-rebuild-order (system): SigmaOS rebuild-order component — Arch package rebuild order from pacman syncdbs, reverse-dep graph + DFS post-order (archlinux/arch-rebuild-order inspired)
+description: "Maintain SigmaOS-rebuild-order (system): SigmaOS rebuild-order component — Arch package rebuild order from pacman syncdbs, reverse-dep graph + DFS post-order (archlinux/arch-rebuild-order inspired)"
 ---
 
 # SigmaOS-rebuild-order Maintenance & Parity Skill
