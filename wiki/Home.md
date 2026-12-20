@@ -1,6 +1,6 @@
 # SigmaOS-rebuild-order
 
-SigmaOS rebuild-order component — Arch package rebuild order from pacman syncdbs, reverse-dep graph + DFS post-order (archlinux/arch-rebuild-order inspired)
+Error types for the rebuild-order component.
 
 ## Overview
 
