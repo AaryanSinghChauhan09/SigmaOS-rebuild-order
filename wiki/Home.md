@@ -4,7 +4,7 @@ Error types for the rebuild-order component.
 
 ## Overview
 
-`SigmaOS-rebuild-order` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-rebuild-order` — Rebuild-order graph computation, ported from `archlinux/arch-rebuild-order`. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
