@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS rebuild-order component — Arch package rebuild order from pacman syncdbs, reverse-dep graph + DFS post-order (archlinux/arch-rebuild-order inspired)
+- **Description:** Rebuild-order graph computation, ported from `archlinux/arch-rebuild-order`
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-rebuild-order` · Version `0.1.0` · Kind `build_ci` · Category `DevOps`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

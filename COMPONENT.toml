@@ -3,7 +3,7 @@ name = "SigmaOS-rebuild-order"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Error types for the rebuild-order component"
+description = "Rebuild-order graph computation, ported from `archlinux/arch-rebuild-order`"
 upstream = ["https://github.com/archlinux/arch-rebuild-order"]
 
 [contract]
