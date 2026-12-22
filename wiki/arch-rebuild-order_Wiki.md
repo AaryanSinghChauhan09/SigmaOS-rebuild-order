@@ -4,7 +4,7 @@ SigmaOS rebuild-order component — Arch package rebuild order from pacman syncd
 
 ## Component contract
 
-- **Provides:** rebuild-order, syncdb-parser, dep-graph
+- **Provides:** `rebuild-order`, `syncdb-parser`, `dep-graph`
 - **Maturity:** Implemented
 - **Language:** rust
 
