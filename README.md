@@ -1,6 +1,6 @@
 # SigmaOS-rebuild-order
 
-- **Description:** Error types for the rebuild-order component
+- **Description:** Rebuild-order graph computation, ported from `archlinux/arch-rebuild-order`
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 4 source file(s), ~637 non-empty LOC
 - **Tests:** `tests/` present
