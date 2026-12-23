@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Rebuild-order graph computation, ported from `archlinux/arch-rebuild-order`"
+license = "GPL-3.0-or-later"
 upstream = ["https://github.com/archlinux/arch-rebuild-order"]
 
 [contract]
